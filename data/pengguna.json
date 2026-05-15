@@ -1,0 +1,14 @@
+[
+    {
+        "tipe": "AdminHRD",
+        "username": "admin",
+        "password": "admin123",
+        "nama": "Administrator HRD",
+        "role": "Admin HRD",
+        "tempat_lahir": "-",
+        "tanggal_lahir": "-",
+        "jenis_kelamin": "-",
+        "agama": "-",
+        "pendidikan_terakhir": "-"
+    }
+]
